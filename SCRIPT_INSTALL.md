@@ -19,7 +19,7 @@ Complete the [requirements](QUICKSTART.md#1-requirements) first:
 Install `git` if needed (`pkg install git`), then run these commands as the normal Termux user, without `su`:
 
 ```sh
-git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux.git ~/yggdrasil-android-guide
+git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/yggdrasil-android-root-termux.git ~/yggdrasil-android-guide
 bash ~/yggdrasil-android-guide/install.sh
 ```
 

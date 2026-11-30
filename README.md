@@ -23,7 +23,7 @@ The guides install one boot script, `10-services.sh`, and enable Yggdrasil. Term
 After the requirements above, install `git` if needed (`pkg install git`), then:
 
 ```sh
-git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux.git ~/yggdrasil-android-guide
+git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/yggdrasil-android-root-termux.git ~/yggdrasil-android-guide
 bash ~/yggdrasil-android-guide/install.sh
 ```
 
@@ -53,10 +53,10 @@ Use the installation guide and QUICKSTART from the same branch.
 
 | Branch | Profile |
 | --- | --- |
-| [main](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/tree/main) | Upstream Yggdrasil, routing, firewall and runit |
-| [webrtc-vpn-compat](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/tree/webrtc-vpn-compat) | Adds the event-driven VPN ULA handler |
-| [direct-vpn-bypass](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/tree/direct-vpn-bypass) | Adds marked outgoing TCP-based and QUIC peer sockets outside the VPN |
-| [ultimate](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/tree/ultimate) | **Recommended; this branch.** Direct peer transport, VPN ULA handler, trusted-device firewall and a one-command [install script](SCRIPT_INSTALL.md) |
+| [main](https://github.com/Plasmoid77/yggdrasil-android-root-termux/tree/main) | Upstream Yggdrasil, routing, firewall and runit |
+| [webrtc-vpn-compat](https://github.com/Plasmoid77/yggdrasil-android-root-termux/tree/webrtc-vpn-compat) | Adds the event-driven VPN ULA handler |
+| [direct-vpn-bypass](https://github.com/Plasmoid77/yggdrasil-android-root-termux/tree/direct-vpn-bypass) | Adds marked outgoing TCP-based and QUIC peer sockets outside the VPN |
+| [ultimate](https://github.com/Plasmoid77/yggdrasil-android-root-termux/tree/ultimate) | **Recommended; this branch.** Direct peer transport, VPN ULA handler, trusted-device firewall and a one-command [install script](SCRIPT_INSTALL.md) |
 
 ## License
 
