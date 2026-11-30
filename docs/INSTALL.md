@@ -390,9 +390,9 @@ MulticastInterfaces: [
 
 `Beacon: true` advertises the phone and `Listen: true` discovers nearby peers. Discovery uses IPv6 link-local multicast (`ff02::114`, UDP port 9001), then establishes TLS/TCP peer connections. `Port: 0` chooses the local TCP port automatically. Multicast creates its own link-local listener even if the regular `Listen` field is empty. Keep public peers for connectivity when no local peer is available.
 
-With compatible LAN multicast enabled on an OpenWrt router, a direct local peer connection lets its [Yggdrasil status module](https://github.com/Plasmoid77/Yggdrasil-OpenWRT/blob/main/source/yggdrasil-status/README.md#behavior) show the phone's native `node` address by matching the router's peer table to the phone's MAC. Wi-Fi membership alone does not supply that address. Client isolation or blocked multicast can prevent discovery. No separate helper service or additional `ygg0` firewall rule is required. To disable discovery, set `MulticastInterfaces: []` and restart Yggdrasil.
+With compatible LAN multicast enabled on an OpenWrt router, a direct local peer connection lets its [Yggdrasil status module](https://github.com/Plasmoid77/yggdrasil-openwrt/blob/main/source/yggdrasil-status/README.md#behavior) show the phone's native `node` address by matching the router's peer table to the phone's MAC. Wi-Fi membership alone does not supply that address. Client isolation or blocked multicast can prevent discovery. No separate helper service or additional `ygg0` firewall rule is required. To disable discovery, set `MulticastInterfaces: []` and restart Yggdrasil.
 
-This field controls local discovery; it does not provide a general Android VPN bypass. The outgoing TCP socket patch for that purpose is documented in the [direct-vpn-bypass branch](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/tree/direct-vpn-bypass).
+This field controls local discovery; it does not provide a general Android VPN bypass. The outgoing TCP socket patch for that purpose is documented in the [direct-vpn-bypass branch](https://github.com/Plasmoid77/yggdrasil-android-root-termux/tree/direct-vpn-bypass).
 
 ### 6.2 Fix the interface name
 
@@ -1832,7 +1832,7 @@ The guide intentionally does not alter the rest of Android's firewall topology.
 
 Check [upstream releases and release notes](https://github.com/yggdrasil-network/yggdrasil-go/releases), including the required Go version, configuration changes and peer/protocol compatibility. Choose a stable release tag deliberately; the examples below use the placeholder `vX.Y.Z`. They do not claim that an unreleased or untested version is compatible.
 
-Use the instructions for your installed profile. `main` builds upstream Yggdrasil; `webrtc-vpn-compat` adds the runit ULA handler; `direct-vpn-bypass` also patches outgoing TCP-based and QUIC/UDP peer sockets. An upstream binary installed over a direct build removes that socket patch. [Direct profile](https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux/blob/direct-vpn-bypass/docs/INSTALL.md#19-updating-yggdrasil).
+Use the instructions for your installed profile. `main` builds upstream Yggdrasil; `webrtc-vpn-compat` adds the runit ULA handler; `direct-vpn-bypass` also patches outgoing TCP-based and QUIC/UDP peer sockets. An upstream binary installed over a direct build removes that socket patch. [Direct profile](https://github.com/Plasmoid77/yggdrasil-android-root-termux/blob/direct-vpn-bypass/docs/INSTALL.md#19-updating-yggdrasil).
 
 A normal update builds separately, validates the existing configuration, saves a rollback copy, then replaces **both** `yggdrasil` and `yggdrasilctl`. Keep the configuration, private key, `Peers`, `MulticastInterfaces`, `IfName`, `AdminListen`, service/boot scripts and firewall. Do not run `-genconf`: preserving the key preserves the node address. No full reinstall or reboot is needed for a normal binary-only update.
 
