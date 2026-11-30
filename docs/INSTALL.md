@@ -301,7 +301,7 @@ First obtain this guide's patch:
 
 ```sh
 cd ~
-git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux.git yggdrasil-android-guide
+git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/yggdrasil-android-root-termux.git yggdrasil-android-guide
 ```
 
 Then clone the pinned Yggdrasil release:
@@ -501,7 +501,7 @@ Keep the regular `Listen: []`. Multicast creates its own link-local listener wit
 
 The Wi-Fi regex limits local discovery only. Public peers still use Android's default physical network, including mobile data. No helper service or extra firewall rules are needed. The existing firewall still protects traffic arriving through `ygg0`.
 
-If a router runs Yggdrasil with compatible LAN multicast, the phone can become its direct LAN peer. The [OpenWrt status module](https://github.com/Plasmoid77/Yggdrasil-OpenWRT/blob/main/source/yggdrasil-status/README.md#behavior) then reads the phone's native `node` address from the router's peer table and maps it to the phone's MAC. A local peer connection is required for this field. Connecting to Wi-Fi alone is not enough.
+If a router runs Yggdrasil with compatible LAN multicast, the phone can become its direct LAN peer. The [OpenWrt status module](https://github.com/Plasmoid77/yggdrasil-openwrt/blob/main/source/yggdrasil-status/README.md#behavior) then reads the phone's native `node` address from the router's peer table and maps it to the phone's MAC. A local peer connection is required for this field. Connecting to Wi-Fi alone is not enough.
 
 Wi-Fi client isolation or blocked multicast can prevent discovery. To disable local discovery but keep public peers, set `MulticastInterfaces: []` and restart Yggdrasil.
 

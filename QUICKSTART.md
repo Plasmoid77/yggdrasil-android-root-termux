@@ -58,7 +58,7 @@ Root comes from `su`. You do not need `sudo` or `tsu`.
 
 ```sh
 cd ~
-git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux.git yggdrasil-android-guide
+git clone --depth 1 --branch ultimate https://github.com/Plasmoid77/yggdrasil-android-root-termux.git yggdrasil-android-guide
 ```
 
 ```sh
