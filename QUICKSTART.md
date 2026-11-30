@@ -46,7 +46,7 @@ Run package and build commands as the normal Termux user. `bash`, `coreutils` an
 
 ```sh
 cd ~
-git clone --depth 1 --branch direct-vpn-bypass https://github.com/Plasmoid77/Yggdrasil-Android-root-Termux.git yggdrasil-android-guide
+git clone --depth 1 --branch direct-vpn-bypass https://github.com/Plasmoid77/yggdrasil-android-root-termux.git yggdrasil-android-guide
 ```
 
 ```sh
